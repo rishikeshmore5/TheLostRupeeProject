@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/thelostrupeeproject/static/css/main.fbc88e4b.css",
+    "main.js": "/thelostrupeeproject/static/js/main.8a5b6b1a.js",
+    "static/media/caseboardbg.png": "/thelostrupeeproject/static/media/caseboardbg.e7d0deae6f2a3f9da2e1.png",
+    "static/media/map.png": "/thelostrupeeproject/static/media/map.a867457d1d2348720c18.png",
+    "static/media/noteBg.png": "/thelostrupeeproject/static/media/noteBg.902945c605039f3272b4.png",
+    "static/media/lost-rupee.png": "/thelostrupeeproject/static/media/lost-rupee.9474abbf3ffc88353d24.png",
+    "static/media/chartBg.jpeg": "/thelostrupeeproject/static/media/chartBg.9a99d15356057f4f707d.jpeg",
+    "static/media/LifeStyleIcon-removebg-preview.png": "/thelostrupeeproject/static/media/LifeStyleIcon-removebg-preview.478fb27094cbc2c8a23c.png",
+    "static/media/lifestyle.png": "/thelostrupeeproject/static/media/lifestyle.0f507ce5540ce4d6020d.png",
+    "static/media/creditcard.png": "/thelostrupeeproject/static/media/creditcard.1393c09e1dc7571c0cee.png",
+    "static/media/CreditCard-removebg-preview.png": "/thelostrupeeproject/static/media/CreditCard-removebg-preview.e107cd327e5f182858ab.png",
+    "static/media/overspending.png": "/thelostrupeeproject/static/media/overspending.8868299a46d982660139.png",
+    "static/media/insurance.png": "/thelostrupeeproject/static/media/insurance.d47a2770bb1949676489.png",
+    "static/media/AutopayIcon-removebg-preview.png": "/thelostrupeeproject/static/media/AutopayIcon-removebg-preview.97257b03a939a0551a4d.png",
+    "static/media/HiddenFeesIcon-removebg-preview.png": "/thelostrupeeproject/static/media/HiddenFeesIcon-removebg-preview.f612b905dcb41ac39d24.png",
+    "static/media/OverspendingIcon-removebg-preview.png": "/thelostrupeeproject/static/media/OverspendingIcon-removebg-preview.911624dbb3b391cd3b47.png",
+    "static/media/SIPIcon-removebg-preview.png": "/thelostrupeeproject/static/media/SIPIcon-removebg-preview.1746a53afed50cb765a6.png",
+    "static/media/EMIIcon-removebg-preview.png": "/thelostrupeeproject/static/media/EMIIcon-removebg-preview.68be5b7724101a470277.png",
+    "static/media/insuranceIcon-removebg-preview.png": "/thelostrupeeproject/static/media/insuranceIcon-removebg-preview.e7d85fac7f880a2bde3c.png",
+    "static/media/TaxIcon-removebg-preview.png": "/thelostrupeeproject/static/media/TaxIcon-removebg-preview.8c0e100da85acd354cae.png",
+    "static/media/caseboard.png": "/thelostrupeeproject/static/media/caseboard.a9e77d82ad291b4ad4d4.png",
+    "static/media/MainNote.jpeg": "/thelostrupeeproject/static/media/MainNote.b32a1bdd96dd43cedc34.jpeg",
+    "static/media/Lane-removebg-preview.png": "/thelostrupeeproject/static/media/Lane-removebg-preview.7e7b583c1f3845f45f32.png",
+    "static/media/Residency-removebg-preview.png": "/thelostrupeeproject/static/media/Residency-removebg-preview.c6108f8e5b6cb4108516.png",
+    "static/media/Garden-removebg-preview.png": "/thelostrupeeproject/static/media/Garden-removebg-preview.3b25781197deec5528c8.png",
+    "static/media/graveyard-removebg-preview.png": "/thelostrupeeproject/static/media/graveyard-removebg-preview.634c76754e308e36db1f.png",
+    "static/media/Mirage-removebg-preview.png": "/thelostrupeeproject/static/media/Mirage-removebg-preview.41208d95971a21b50cac.png",
+    "static/media/Forest-removebg-preview.png": "/thelostrupeeproject/static/media/Forest-removebg-preview.23d7a1a7e3aef6405c26.png",
+    "static/media/Danger-removebg-preview.png": "/thelostrupeeproject/static/media/Danger-removebg-preview.f73756ea4a9cfff3f2c7.png",
+    "static/media/Cliff-removebg-preview.png": "/thelostrupeeproject/static/media/Cliff-removebg-preview.09c06261ed0b608a1b64.png",
+    "static/media/Canyon-removebg-preview.png": "/thelostrupeeproject/static/media/Canyon-removebg-preview.d5f8d23be3f62099e015.png",
+    "static/media/Tunnel-removebg-preview.png": "/thelostrupeeproject/static/media/Tunnel-removebg-preview.4ba85b434dca08f76bfd.png",
+    "index.html": "/thelostrupeeproject/index.html",
+    "main.fbc88e4b.css.map": "/thelostrupeeproject/static/css/main.fbc88e4b.css.map",
+    "main.8a5b6b1a.js.map": "/thelostrupeeproject/static/js/main.8a5b6b1a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fbc88e4b.css",
+    "static/js/main.8a5b6b1a.js"
+  ]
+}
