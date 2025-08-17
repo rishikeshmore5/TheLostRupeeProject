@@ -1,0 +1,124 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fffdf4;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    position: relative;
+  }
+  
+  /* Logo */
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo {
+    height: 40px;
+  }
+  
+  /* Menu (default: desktop) */
+  .navbar-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar-menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+  
+  .navbar-menu a:hover {
+    color: #1a237e;
+  }
+  
+  /* Sign In Button */
+  .signin-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #1a1753;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .signin-btn:hover {
+    background-color: #0f0c3f;
+  }
+  
+  /* Hamburger (hidden by default on desktop) */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+  }
+  
+  .hamburger span {
+    width: 24px;
+    height: 3px;
+    background: #222;
+    border-radius: 2px;
+    transition: all 0.6s ease;
+  }
+  
+  /* 📱 Mobile view */
+  @media (max-width: 768px) {
+    /* Show hamburger */
+    .hamburger {
+      display: flex;
+    }
+  
+    /* Smooth dropdown menu */
+    .navbar-menu {
+      z-index: 2000;
+      flex-direction: column;
+      gap: 12px;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      background: #fffdf4;
+      padding: 0 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  
+      /* Start hidden */
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 2s ease, opacity 0.5s ease;
+    }
+  
+    /* When open */
+    .navbar-menu.show {
+      max-height: 400px; /* big enough to fit all items */
+      opacity: 1;
+      padding: 15px 20px;
+    }
+  
+    .navbar-menu a {
+      font-size: 16px;
+      padding: 6px 0;
+      display: block;
+    }
+  
+    .signin-btn {
+      width: 100%;
+      justify-content: center;
+      margin-top: 10px;
+    }
+  }
+  
